@@ -130,6 +130,7 @@ Each category contains a clean markdown table with tool name, short use case, an
 | Coast | Coast provides spend management and corporate cards for businesses | [🔗](https://coastpay.com) |
 | Credit Repair Cloud | Software for credit repair businesses to manage clients and operations | [🔗](https://www.creditrepaircloud.com) |
 | CurrencyFair | International money transfers at better exchange rates | [🔗](https://currencyfair.com) |
+| DeedArc | UK bridging finance platform for limited companies to estimate costs, prepare a case, and compare proposals from selected lenders | [🔗](https://deedarc.com/) |
 | Dext | Dext automates bookkeeping and expense management for businesses | [🔗](https://dext.com) |
 | Doola | Doola helps non-US founders incorporate and manage US companies | [🔗](https://www.doola.com) |
 | EquityMultiple | Platform for accredited investors to access real estate investments | [🔗](https://equitymultiple.com) |
