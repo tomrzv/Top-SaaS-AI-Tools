@@ -58,6 +58,7 @@ Each category contains a clean markdown table with tool name, short use case, an
 | Looka | AI logo maker for branding and design | [🔗](https://looka.com) |
 | Meshy | AI tool generating 3D assets from text and images | [🔗](https://www.meshy.ai) |
 | Motion | AI powered productivity tool for scheduling and task management | [🔗](https://motionapp.com) |
+| Nexior | Self-hostable workspace for editing product reference images and reviewing AI media drafts. Media API metered. | [🔗](https://studio.acedata.cloud/) |
 | OpenArt | AI art generator and image search engine | [🔗](https://openart.ai) |
 | Pacdora | Pacdora is a platform for creating and sharing AI generated images | [🔗](https://www.pacdora.com) |
 | Photo AI | AI tool enhances and transforms photos automatically | [🔗](https://photoai.com) |
