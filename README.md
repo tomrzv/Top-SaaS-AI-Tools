@@ -531,6 +531,7 @@ Each category contains a clean markdown table with tool name, short use case, an
 | Sked Social | Sked Social manages and schedules social media content | [🔗](https://skedsocial.com) |
 | Snapchat | Visual messaging app for ephemeral photos and videos | [🔗](https://www.snapchat.com) |
 | Sociamonials | Social media management platform for scheduling and analytics | [🔗](https://www.sociamonials.com) |
+| Sprites | AI ads agent that makes your image and video ads and runs them on Meta, Google, LinkedIn, TikTok and Reddit | [🔗](https://www.sprites.ai) |
 | Taplio | Taplio helps users grow their LinkedIn presence effectively | [🔗](https://taplio.com) |
 | TubeBuddy | TubeBuddy helps YouTube creators optimize their channels | [🔗](https://tubebuddy.com) |
 | vidIQ | YouTube optimization tool providing analytics and keyword research | [🔗](https://vidiq.com) |
