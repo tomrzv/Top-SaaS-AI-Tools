@@ -53,6 +53,7 @@ Each category contains a clean markdown table with tool name, short use case, an
 | Kaiber | AI video generation platform creating unique visuals from text or images | [🔗](https://kaiber.ai) |
 | Kittl | Kittl is a design platform for creating custom graphics and merchandise | [🔗](https://www.kittl.com) |
 | Leonardo Ai | Generates high quality images using artificial intelligence | [🔗](https://leonardo.ai) |
+| LobbyClip | Turns two photos into short AI duo videos for friends, couples or pets | [🔗](https://www.lobbyclip.com/) |
 | LOGO.com | Logo com creates custom logos using AI | [🔗](https://logo.com) |
 | Logome | Logome creates personalized logos using AI | [🔗](https://www.logome.ai) |
 | Looka | AI logo maker for branding and design | [🔗](https://looka.com) |
