@@ -123,6 +123,7 @@ Each category contains a clean markdown table with tool name, short use case, an
 | Airwallex | Global payments and financial infrastructure for businesses | [🔗](https://www.airwallex.com) |
 | Ark7 | Fractional real estate investing platform for residential properties | [🔗](https://ark7.com) |
 | Aspire | Aspire helps businesses manage expenses and spend smarter | [🔗](https://aspireapp.com) |
+| Bitpont | Compare token swap and bridge quotes before signing in a wallet. [Referral program](https://www.bitpont.com/referrals/) | [🔗](https://www.bitpont.com/) |
 | Blueberry | Blueberry Markets is an online forex and CFD broker | [🔗](https://www.blueberrymarkets.com) |
 | Born To Sell | Sales training and resources for business professionals | [🔗](https://borntosell.com) |
 | CIT Bank | CIT Bank offers commercial and consumer banking services | [🔗](https://www.cit.com) |
