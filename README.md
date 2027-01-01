@@ -469,6 +469,7 @@ Each category contains a clean markdown table with tool name, short use case, an
 | Kaspr | Find verified professional contact information for sales prospecting | [🔗](https://www.kaspr.io) |
 | Keap | Keap provides small business CRM and marketing automation software | [🔗](https://keap.com) |
 | Kixie | Kixie is a sales engagement platform for automated calling | [🔗](https://www.kixie.com) |
+| Leadsets | B2B contact data API and MCP server for AI agents to find and enrich prospects | [🔗](https://www.leadsets.ai/) |
 | Leadpages | Build landing pages websites and popups quickly | [🔗](https://www.leadpages.com) |
 | Lusha | Find business contact information for sales and recruiting | [🔗](https://lusha.com) |
 | monday.com | Work operating system for managing projects and teams | [🔗](https://monday.com) |
