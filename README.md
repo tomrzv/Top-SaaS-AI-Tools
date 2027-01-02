@@ -688,6 +688,7 @@ Each category contains a clean markdown table with tool name, short use case, an
 | Elai | AI video generation platform creating realistic avatars and voiceovers | [🔗](https://elai.io) |
 | FlexClip | Online video maker for quick, easy video creation | [🔗](https://www.flexclip.com) |
 | Fliki | Fliki creates videos and audio from text using AI | [🔗](https://fliki.ai) |
+| GenPlenty | Animates still images with motion prompts and previews the credit cost of each clip | [🔗](https://genplenty.com/) |
 | HeyGen | Create realistic AI avatars and videos from text | [🔗](https://heygen.com) |
 | Invideo AI | Invideo AI creates videos from text prompts | [🔗](https://invideo.io) |
 | Klap | Klap is a platform for creating and sharing short-form videos | [🔗](https://klap.app) |
